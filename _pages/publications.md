@@ -8,7 +8,6 @@ author_profile: true
 \* denotes equal contribution.  $\dagger$ denotes corresponding authors.
 
 ## Preprints
-- Ziyang Ding, Linjian Meng, Yiming Wu, Yuhan Li, Yuhao Liu, **Zhen Zhao** $\dagger$, "CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization", arXiv:[2605.08802](https://arxiv.org/abs/2605.08802) 
 
 - Yuchen Li, Ziru Wei, **Zhen Zhao**, Yi Liu, and Luping Zhou. "Semi-MedRef: Semi-Supervised Medical Referring Image Segmentation with Cross-Modal Alignment." *arXiv preprint arXiv:[2605.15720](https://arxiv.org/abs/2605.15720)* (2026).
   
@@ -27,6 +26,7 @@ author_profile: true
 - **Zhen Zhao**, Wenqi Huang, Zicheng Wang, Jiaxuan Hou, Peng Li, Lei Bai $\dagger$, "senseflow: a physics-informed and self-ensembling iterative framework for power flow estimation", arXiv:[2505.12302](https://arxiv.org/abs/2505.12302), CIKM Full Research, 2026.
 - **Zhen Zhao**, Sizhe Zhang, Meng Zhao, Luping Zhou, Yiming Wu $\dagger$. "Disagreement and Beyond: Boosting Semi-supervised Medical Image Segmentation with Data Perturbation and Model Stabilization" arXiv:[2308.11903](https://arxiv.org/abs/2308.11903), WAICA, 2026
 - Wenqi Huang, Bo Zhao, Yihang Liu, Qiaoqiao Li, Jiaxuan Hou, Rui Su, **Zhen Zhao** $\dagger$，"Power System Operational Risk Assessment and Reasoning Method Based on Large Language Models", 电力系统自动化, 2026.
+- Ziyang Ding, Linjian Meng, Yiming Wu, Yuhan Li, Yuhao Liu, **Zhen Zhao** $\dagger$, "CoLVR: Enhancing Exploratory Latent Visual Reasoning via Contrastive Optimization", arXiv:[2605.08802](https://arxiv.org/abs/2605.08802), Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.
 - Qinghe Ma, **Zhen Zhao** $\dagger$, Yiming Wu, Jian Zhang, LEI BAI, Yinghuan Shi $\dagger$, Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning. Forty-Third International Conference on Machine Learning (ICML), 2026.
 - Lihe Yang, **Zhen Zhao** $\dagger$, Hengshuang Zhao $\dagger$，"SigLIP-HD by Fine-to-Coarse Supervision", International Conference on Learning Representations (ICLR), 2026
 
